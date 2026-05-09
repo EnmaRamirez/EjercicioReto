@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+}
+
+.contenedor {
+    width: min(1050px, 92%);
+    margin: 35px auto;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1f7aec, #0fb981);
+    color: white;
+    border-radius: 22px;
+    padding: 34px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    box-shadow: 0 18px 35px rgba(26, 70, 120, 0.22);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 8px 0;
+}
+
+.hero p {
+    margin: 0;
+    max-width: 620px;
+    line-height: 1.5;
+}
+
+.etiqueta {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 18px;
+    padding: 24px;
+    margin-top: 22px;
+    box-shadow: 0 12px 25px rgba(22, 38, 62, 0.08);
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #d4dcea;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+button,
+.boton-secundario {
+    border: none;
+    background: #1f7aec;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.boton-secundario {
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.tarjeta .boton-secundario {
+    color: #1f7aec;
+    background: #eef5ff;
+    border: 1px solid #d8e8ff;
+}
+
+.boton-eliminar {
+    background: #e94242;
+}
+
+.mensaje {
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+.encabezado-tabla {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th,
+td {
+    padding: 13px;
+    border-bottom: 1px solid #edf1f7;
+    text-align: left;
+}
+
+th {
+    background: #f7faff;
+}
+
+@media (max-width: 800px) {
+    .hero,
+    .encabezado-tabla {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+}

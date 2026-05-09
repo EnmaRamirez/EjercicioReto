@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API REST + Web Básica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="contenedor">
+        <section class="hero">
+            <div>
+                <p class="etiqueta">Ejemplo ASP.NET Core</p>
+                <h1>Productos</h1>
+                <p>Esta página consume una API REST básica y también tiene Swagger habilitado para probar los endpoints.</p>
+            </div>
+            <a class="boton-secundario" href="/swagger" target="_blank">Abrir Swagger</a>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Agregar producto</h2>
+            <form id="formProducto" class="formulario">
+                <input id="nombre" type="text" placeholder="Nombre" required>
+                <input id="precio" type="number" step="0.01" placeholder="Precio" required>
+                <input id="stock" type="number" placeholder="Stock" required>
+                <input id="categoria" type="text" placeholder="Categoría" required>
+                <button type="submit">Guardar</button>
+            </form>
+            <p id="mensaje" class="mensaje"></p>
+        </section>
+
+        <section class="tarjeta">
+            <div class="encabezado-tabla">
+                <h2>Listado de productos</h2>
+                <button id="btnRecargar" class="boton-secundario">Recargar</button>
+            </div>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Precio</th>
+                            <th>Stock</th>
+                            <th>Categoría</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaProductos"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
